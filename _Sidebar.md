@@ -9,4 +9,5 @@
     * [Drupal](Drupal)
   * [Apps](Apps)
     * [Rails](Rails)
+      * [Testing Philosophy](Testing Philosophy)
     * [iOS](iOS)
