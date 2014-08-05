@@ -32,7 +32,7 @@ of every gem so you know how to set it up and how/why it works.
 
 ### Administration
 
-* activeadmin or rails_admin
+* rails_admin
 
 ### User authentication
 
