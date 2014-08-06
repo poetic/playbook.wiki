@@ -11,5 +11,6 @@
     * [Rails](Rails)
       * [Guard](Guard)
       * [Testing Philosophy](Testing Philosophy)
+      * [The Rails Way](The Rails Way)
     * [iOS](iOS)
     * [Android](Android)
