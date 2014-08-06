@@ -1,3 +1,5 @@
+# Code Organization
+
 ### Javascripts
 
 One good way to organize your javascript (these days even Rails apps are very JS
