@@ -1,4 +1,5 @@
-## Code snippet to get Guard notifications in tmux
+## Guard notifications in tmux
+    # Guardfile
     notification :tmux,
       display_message: true,
       timeout: 5, # in seconds
