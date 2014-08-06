@@ -36,7 +36,7 @@ of every gem so you know how to set it up and how/why it works.
 
 ### User authentication
 
-* devise + rolify, or sorcery
+* devise + rolify, or sorcery + cancancan
 
 ### For Apis
 
