@@ -1,6 +1,8 @@
-Rails is the ideal environment for developer happyness. **If you are careful and
-you are smart about bootstraping your Rails project, you are almost
-guaranteeing that your project will remain healthy for a long time.**
+Rails is the ideal environment for developer happyness. If you are careful and
+you are smart about setting up your Rails project, you are almost
+guaranteeing that your project will remain healthy for a long time. What I mean by this is that you should, at least, setup an application.yml file with the ENV vars (thanks to the figaro gem), setup the staging environment and setup Rspec. 
+
+**A strong and well thought out initial setup is a solid foundation to support a project of any size. A weak setup will only make the project crumble in the future.** 
 
 ## What you need to know
 
