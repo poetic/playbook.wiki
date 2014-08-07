@@ -9,3 +9,22 @@ Run `cordova run android` in your project's cordova directory which will run it 
 To interact with the Javascript part of the app, in chrome go to [chrome://inspect](chrome:///inspect) and inspect your app. 
 
 To view the device logs run `adb logcat` in your terminal. This log is pretty verbose so you can filter it out to a specific activity to clean it up. See [this SO answer](http://stackoverflow.com/a/14607710/1720355) for how to do that. Something like this should be a good start: `adb logcat CordovaActivity:V CordovaWebView:V CordovaLog:V YourAppName:V \*:S`
+
+This log is most useful when a plugin is not working properly as it will log errors you otherwise wouldn't see that come from native parts of the application.
+
+
+# Facebook Login
+
+Using the [phonegap facebook plugin](https://github.com/Wizcorp/phonegap-facebook-plugin) you need to do a few extra steps to get it working properly on Android. 
+
+You need to setup a facebook app and then go to it's settings and add the Android platform. Enter the package name and class name(app name). You will need to fill in the Keyhash section as well. Follow the "Generating a keystore" steps below to generate one.
+
+**generating a Key Hash**
+
+1. `cd ~/.android`
+2. `keytool -exportcert -alias androiddebugkey -keystore debug.keystore | openssl sha1 -binary | openssl base64`
+3. When it prompts you for a password, type android and hit Enter
+
+Copy the value printed in the terminal that ends with an “=” and paste it in the Key Hash field in Facebook. Then click the Save Changes button.
+
+[original source](http://stackoverflow.com/a/12577997/1720355}
