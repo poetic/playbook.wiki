@@ -88,6 +88,8 @@ When we create a view it is so we can list off a series of nodes so the view wou
 
 Review the design again and try to imagine what content pieces exist and how they will be organized into content types.
 
+When first building your content types, and adding the subsequent fields inside it, make sure that the description field is filled out in a way that would make it easy for someone who is first using the site to understand what everything is supposed to do, how it is used, and what other entities on the site it may interact with.
+
 ![](http://i.imgur.com/bddHvLv.png)
 
 Looking at the above design we can see multiple image galleries. This design tells us that we will have a content type of Gallery and that this specific page will be a view of Gallery nodes.
