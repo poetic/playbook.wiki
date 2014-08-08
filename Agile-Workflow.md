@@ -4,9 +4,9 @@ At Poetic we adhere to a strict agile workflow so that projects are organized an
 
 ### Monday - Sprint Planning Meetings/Beginning of Sprint
 
-Monday mornings at 9am we have "Sprint Planning Meetings" with John. We will do a meeting for each project that needs tasks done for the week's sprint. Present in each meeting will be John, the QA guy, and the developer(s). Tasks will be distributed between the developers until all approved tasks are scheduled. The point of this meeting is to get the week off to a good start where everyone knows exactly what they are doing and John is kept up to date on the status of each project. It is a great place to ask questions and discuss potential roadblocks coming up. 
+Monday mornings at 9am we have "Sprint Planning Meetings" with the Team Leader. We will do a meeting for each project that needs tasks done for the week's sprint. Present in each meeting will be the Team Leader, the QA guy, and the developer(s). Tasks will be distributed between the developers until all approved tasks are scheduled. The point of this meeting is to get the week off to a good start where everyone knows exactly what they are doing and the Team Leader is kept up to date on the status of each project. It is a great place to ask questions and discuss potential roadblocks coming up. 
 
-The developer will also present last weeks completed work so that John can go though it with the client when he has the client meeting.
+The developer will also present last weeks completed work so that the Team Leader can go though it with the client when he has the client meeting.
 
 At the conclusion of these meetings, each developer should have around 40 hours of estimated tasks. This allows the developer ample work so that there isn't any wasted time throughout the week.
 
@@ -30,7 +30,7 @@ The client will be given an ideas board for them to brainstorm and discuss ideas
 
 # Client Weekly Meetings
 
-John will have meetings with clients that have active projects throughout the week to update them on the progress and discuss new features and changes to prepare for the Sprint Planning meetings on Monday. The developer may sometimes be called into these meetings for domain specific questions but we will try to keep this to a minimum so that the developer remains undisturbed and can focus on their tasks.
+The Team Leader will have meetings with clients that have active projects throughout the week to update them on the progress and discuss new features and changes to prepare for the Sprint Planning meetings on Monday. The developer may sometimes be called into these meetings for domain specific questions but we will try to keep this to a minimum so that the developer remains undisturbed and can focus on their tasks.
 
 # Sprint Code Guidelines
 
