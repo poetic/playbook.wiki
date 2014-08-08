@@ -6,6 +6,8 @@ At Poetic we adhere to a strict agile workflow so that projects are organized an
 
 Monday mornings at 9am we have "Sprint Planning Meetings" with John. We will do a meeting for each project that needs tasks done for the week's sprint. Present in each meeting will be John, the QA guy, and the developer(s). Tasks will be distributed between the developers until all approved tasks are scheduled. The point of this meeting is to get the week off to a good start where everyone knows exactly what they are doing and John is kept up to date on the status of each project. It is a great place to ask questions and discuss potential roadblocks coming up. 
 
+The developer will also present last weeks completed work so that John can go though it with the client when he has the client meeting.
+
 At the conclusion of these meetings, each developer should have around 40 hours of estimated tasks. This allows the developer ample work so that there isn't any wasted time throughout the week.
 
 ### Tuesday through Thursday - Midweek grinding
