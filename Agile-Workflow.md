@@ -10,6 +10,10 @@ The developer will also present last weeks completed work so that the Team Leade
 
 At the conclusion of these meetings, each developer should have around 40 hours of estimated tasks. This allows the developer ample work so that there isn't any wasted time throughout the week.
 
+### Tuesday - Push Day
+
+Code will me merged from development into the master branch and pushed to production. Critical bugs will be the exception that we need to push before then.
+
 ### Tuesday through Thursday - Midweek grinding
 
 During the week it should be heads down grinding out your assigned tasks. We will try to keep the office in an optimal state for "zone finding". This time is where the majority of work will be completed.
