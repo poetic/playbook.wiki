@@ -1,3 +1,3 @@
-The core philosophy is do integration testing because tests how a user actually uses the app. If you simulate true user interaction, you will be accessing most of the controller and model logic; therefore, most of those methods are tested. If you run into an instance where integration testing does not test a model method, then write a model test. 
+The core philosophy is do integration testing because that tests how a user actually uses the app. If you simulate true user interaction, you will be accessing most of the controller and model logic; therefore, most of those methods are tested. If you run into an instance where integration testing does not test a model method, then write a model test. 
 
 Another way of putting it is, if you test all the individual parts of a car and they all work, the car still won't run if they aren't put together right. 
