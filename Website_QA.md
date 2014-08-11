@@ -23,6 +23,8 @@ Tests for optimization and performance on web and mobile environments according 
 
 ## Aesthetic
 The aesthetic test ensures that the site looks correct in all browsers and devices at each break point.
+* **Content Validation**
+Ensure that all image, video and other content is present.
 * **Alignment Validation**  
 Test that elements are aligned properly at all breakpoints and that no content extends beyond the page template.
 * **Styling Validation**  
