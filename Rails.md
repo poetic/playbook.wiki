@@ -105,3 +105,15 @@ For a good example of a well setup app, look into:
 files with good configuration:
 `spec/spec_helper.rb`
 `config/environments/`
+
+# Environments
+
+We run Rails in a few different environments. Development, Staging, and Production. Development is simple, it's what we run locally when developing. Staging and Production are both cloud based environments, usually on Heroku.
+
+**staging**
+Staging is meant to be as close to production as possible. It's purpose is to help us catch problems before they appear in production. We also use it to give out development links to websites or development api's that apps use. 
+
+**production**
+Production is the real deal. It's the environment that the public uses. It usually is a little beefier than the staging server and has tools like Newrelic and Hirefire installed on it. We monitor this server for performance and if it starts throwing exceptions or crashing we have to fix it asap. 
+
+A note about pushing to Heroku: When you do a push, good practice is to provide the remote name and branch. The reason is that it's very possible to push to a non-master branch and that's pretty pointless since Heroku runs apps from the master branch. So when you push, run `git push remotename master` to make sure you push to the master branch. 
