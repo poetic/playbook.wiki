@@ -62,10 +62,10 @@ Once approved, the reviewer can merge the pull request into the branch and you c
    ```
 5. Create a pull request to from the new branch to development
 
-![Step 1](http://i.imgur.com/jZWvsHR)
+![Step 1](http://i.imgur.com/jZWvsHR.png)
 
-![Step 2](http://i.imgur.com/LQ0qtdZ)
+![Step 2](http://i.imgur.com/LQ0qtdZ.png)
 
-![Step 3](http://i.imgur.com/9maz8mT)
+![Step 3](http://i.imgur.com/9maz8mT.png)
 
 After that you are set up for the week. You can continue to work on the sprint branch and push to origin as usual and the pull request will be updated.
