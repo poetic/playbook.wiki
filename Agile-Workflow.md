@@ -47,19 +47,9 @@ Once approved, the reviewer can merge the pull request into the branch and you c
 ## How to set up your project each week
 
 1. Navigate to your project's git directory in your terminal
-2. Checkout and pull the development branch: 
-
-  ```sh
-  git checkout development && git pull origin development
-  ```
-3. Create a branch for this week's sprint:
-   ```sh
-   git checkout -b sprint/sprint-num
-   ```
-4. Push the new branch
-   ```sh
-   git push origin
-   ```
+2. Checkout and pull the development branch: `git checkout development && git pull origin development`
+3. Create a branch for this week's sprint: `git checkout -b sprint/sprint-num`
+4. Push the new branch `git push origin`
 5. Create a pull request to from the new branch to development
 
 ![Step 1](http://i.imgur.com/jZWvsHR.png)
