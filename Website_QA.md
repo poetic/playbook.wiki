@@ -2,8 +2,8 @@ The quality assurance process is intended to be a brutal assault on the technica
 
 The quality assurance test will be governed by three primary categories: Technical, Aesthetic and User Experience (UX)
 
-# Technical
+## Technical
 
-# Aesthetic
+## Aesthetic
 
-# User Experience (UX)
+## User Experience (UX)
