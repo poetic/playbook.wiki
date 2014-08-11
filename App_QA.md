@@ -6,9 +6,9 @@ The quality assurance process will test each page according to three primary cat
 The technical validations ensure that the site's infrastructure is sound and features work across all devices.
 * **Feature Validation**  
 Test that each feature works stably as designed.
-* **Bug Finding**
+* **Bug Finding**  
 Test the app for any hard or soft crash bugs aiming for 100% regression.
-* **Regression Testing**
+* **Regression Testing**  
 Validate fixes as designers update and correct issues within the app.
 
 ## Aesthetic
