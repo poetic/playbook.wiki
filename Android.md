@@ -28,3 +28,31 @@ You need to setup a facebook app and then go to it's settings and add the Androi
 Copy the value printed in the terminal that ends with an “=” and paste it in the Key Hash field in Facebook. Then click the Save Changes button.
 
 [original source](http://stackoverflow.com/a/12577997/1720355}
+
+# Releasing Apps
+
+### Signing you app
+
+You need to sign the apps with your computer before you can release them. Run this command to generate a release keystore for the project:
+
+```sh
+keytool -genkey -v -keystore appname.keystore -alias appname -keyalg RSA -keysize 2048 -validity 10000
+```
+
+You will then need to sign the apk with the newly generated keystore.
+
+```sh
+jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore keys/appname.keystore cordova/platforms/android/ant-build/AppName-release-unsigned.apk appname
+```
+
+Finally you need to run the zipalign command to generate the final apk
+
+```sh
+zipalign -v 4 cordova/platforms/android/ant-build/AppName-release-unsigned.apk cordova/platforms/android/ant-build/AppName.apk
+```
+
+Remembering those commands is hard. I have a script you can add to apps that you can run to generate releases. The gist is [here](https://gist.github.com/jakecraige/f5e89cdc0013d19bb64b). Replace out the references to eventassist and throw it in your project to make your life easier!
+
+**References**
+http://developer.android.com/tools/publishing/app-signing.html
+http://stackoverflow.com/a/3804645/1720355
