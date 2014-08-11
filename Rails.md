@@ -93,7 +93,7 @@ show demos and try new code in a production-like env. Make sure your
 application.yml file has separate keys for apis depending on what environment
 you are on. For a more detailed explanation on this look into the **figaro** gem.
 Also, you need to manually set the Rails.env variable manually on the staging
-site, otherwise it will think it is in production.
+site, otherwise it will think it is in production. TODO: add heroku command to do this.
 
 ## Guides
 
