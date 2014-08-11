@@ -1,34 +1,47 @@
 The quality assurance process is intended to be a brutal assault on the technical, aesthetic, and experiential integrity of a website. We will utilize automated external and internal tools in combination with manual oversight to identify weaknesses in the web content. After withstanding the rigors of this assessment, then we can feel confident in delivering our work to the client.
 
-The quality assurance process will test each page according to three primary categories: Technical, Aesthetic and User Experience (UX)
+The quality assurance process will test each page according to four primary categories: Technical, Aesthetic, Copy and User Experience (UX)
 
 ## Technical
-* [Markup Validation](http://validator.w3.org/)  
+* **[Markup Validation](http://validator.w3.org/)**  
 Tests the integrity of the html according to the W3C standards.
-* [CSS Validation] (http://jigsaw.w3.org/css-validator/)  
+* **[CSS Validation] (http://jigsaw.w3.org/css-validator/)**  
 Tests the integrity of the CSS according to the W3C standards. Markup validations should pass before validating the CSS.
-* [Broken Link Validation] (http://validator.w3.org/checklink)  
+* **[Broken Link Validation] (http://validator.w3.org/checklink)**  
 Tests for broken anchor and resource links. 
-* [Mobile Friendly Validation] (http://validator.w3.org/mobile/)  
+* **[Mobile Friendly Validation] (http://validator.w3.org/mobile/)**  
 Tests for mobile friendliness according to the W3C mobileOK Basic Test 1.0.
-* [Page Speed Validation] (http://developers.google.com/speed/pagespeed/insights/)  
+* **[Page Speed Validation] (http://developers.google.com/speed/pagespeed/insights/)**  
 Tests for optimization and performance on web and mobile environments according to Google.
-* Basic SEO Validation
+* **Basic SEO Validation**
+  * Page title must be present and sensible
   * Meta description must be present and sensible
   * Each page must have an appropriate h1
   * Links must all have sensible titles and target blank if external
   * Images must all have sensible alts
 
 ## Aesthetic
-* Alignment Validation  
+* **Alignment Validation**  
 Test that elements are aligned properly at all breakpoints and that no content extends beyond the page template.
-* Styling Validation  
+* **Styling Validation**  
 Test that elements are consistently styled and aesthetically pleasing.
-* Sizing Validation  
+* **Sizing Validation**  
 Test that elements are appropriately sized without warping.
-* Transition/Animation Validation  
+* **Transition/Animation Validation**  
 Test that transitions and animations are consistent, non-buggy and do not flicker.
-* Z-Depth Validation  
+* **Z-Depth Validation**  
 Test that elements overlay properly across the page.
 
+## Copy
+* **Copy Validation**
+  * Spelling errors must be eliminated
+  * Run-on and fragmented sentences must be corrected
+  * Punctuation errors must be corrected
+  * Punctuation must be standardized in all headings and lists
+
 ## User Experience (UX)
+* **UX Validation**
+  * Features must work as expected
+  * Forms must denote mandatory fields correctly
+  * Links must target appropriately
+  * Raise any issues that impede a satisfying user experience
