@@ -3,17 +3,32 @@ The quality assurance process is intended to be a brutal assault on the technica
 The quality assurance process will test each page according to three primary categories: Technical, Aesthetic and User Experience (UX)
 
 ## Technical
-* [Markup Validation](http://validator.w3.org/)
-* [CSS Validation] (http://jigsaw.w3.org/css-validator/)
-* [Broken Link Validation] (http://validator.w3.org/checklink)
-* [Mobile Friendly Validation] (http://validator.w3.org/mobile/)
-* [Page Speed Validation] (http://developers.google.com/speed/pagespeed/insights/)
+* [Markup Validation](http://validator.w3.org/)  
+Tests the integrity of the html according to the W3C standards.
+* [CSS Validation] (http://jigsaw.w3.org/css-validator/)  
+Tests the integrity of the CSS according to the W3C standards. Markup validations should pass before validating the CSS.
+* [Broken Link Validation] (http://validator.w3.org/checklink)  
+Tests for broken anchor and resource links. 
+* [Mobile Friendly Validation] (http://validator.w3.org/mobile/)  
+Tests for mobile friendliness according to the W3C mobileOK Basic Test 1.0.
+* [Page Speed Validation] (http://developers.google.com/speed/pagespeed/insights/)  
+Tests for optimization and performance on web and mobile environments according to Google.
 * Basic SEO Validation
-  * Meta description must be present and legible
+  * Meta description must be present and sensible
   * Each page must have an appropriate h1
-  * Links must all have titles and target blank if external
-  * Images must all have alts
+  * Links must all have sensible titles and target blank if external
+  * Images must all have sensible alts
 
 ## Aesthetic
+* Alignment Validation  
+Test that elements are aligned properly at all breakpoints and that no content extends beyond the page template.
+* Styling Validation  
+Test that elements are consistently styled and aesthetically pleasing.
+* Sizing Validation  
+Test that elements are appropriately sized without warping.
+* Transition/Animation Validation  
+Test that transitions and animations are consistent, non-buggy and do not flicker.
+* Z-Depth Validation  
+Test that elements overlay properly across the page.
 
 ## User Experience (UX)
