@@ -59,7 +59,34 @@ http://stackoverflow.com/a/3804645/1720355
 
 ## App icon and splash screens
 
-TODO: Fill in how to add splash screen's and icons
+The path to the final file is within the android folder of the cordova project. In our ember-cli apps, this will be `cordova/android/`
+
+**Icon sizing**
+
+The designer should name the files icon-32x32.png. The developer will rename each to icon.png when put in the correct folder.
+
++ 36x36 - found in `res/drawable-ldpi`
++ 48x48 - found in `res/drawable-mdpi`
++ 72x72 - found in `res/drawable-hdpi`
++ 96x96 - found in `res/drawable-xhdpi`
+
+**Splashscreen sizing**
+
+The files should be named screen-32x32.png. The developer will rename each to screen.png when put in the correct folder.
+
+Portrait
+
++ 200x320  - found in `res/drawable-port-ldpi`
++ 320x480 - found in `res/drawable-port-mdpi`
++ 480x800 - found in `res/drawable-port-hdpi`
++ 720x1280 - found in `res/drawable-port-xhdpi`
+
+Landscape
+
++ 320x200  - found in `res/drawable-land-ldpi`
++ 480x320 - found in `res/drawable-land-mdpi`
++ 800x480 - found in `res/drawable-land-hdpi`
++ 1280x720 - found in `res/drawable-land-xhdpi`
 
 **References**
 http://cordova.apache.org/docs/en/3.5.0/config_ref_images.md.html#Icons%20and%20Splash%20Screens
