@@ -14,6 +14,7 @@
       * [Guard](Guard)
       * [Testing Philosophy](Testing Philosophy)
       * [The Rails Way](The Rails Way)
+      * [Databases](Databases-for-Rails)
     * [iOS](iOS)
     * [Android](Android)
     * [QA](App_QA)
