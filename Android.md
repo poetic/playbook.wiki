@@ -56,3 +56,10 @@ Remembering those commands is hard. I have a script you can add to apps that you
 **References**
 http://developer.android.com/tools/publishing/app-signing.html
 http://stackoverflow.com/a/3804645/1720355
+
+## App icon and splash screens
+
+TODO: Fill in how to add splash screen's and icons
+
+**References**
+http://cordova.apache.org/docs/en/3.5.0/config_ref_images.md.html#Icons%20and%20Splash%20Screens
