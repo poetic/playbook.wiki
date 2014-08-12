@@ -40,3 +40,10 @@ That's the manual process, there is an easier way for our apps. First, Download 
 3. Click upload and follow the steps it gives you. 
 
 Huzzah! Way easier. It's our preferred method. 
+
+## App icon and splash screens
+
+TODO: Fill in how to add splash screen's and icons
+
+**References**
+http://cordova.apache.org/docs/en/3.5.0/config_ref_images.md.html#Icons%20and%20Splash%20Screens
