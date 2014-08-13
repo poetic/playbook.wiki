@@ -18,25 +18,25 @@
     * [iOS](iOS)
     * [Android](Android)
     * [QA](App_QA)
-* [Marketing]
-  * [Objective]
-  * [Product Marketing]
-    * [Data-driven Design]
-      * [Analytics]
-      * [User Stories]
-        * [Personas]
-    * [Pirate Metrics (AARRR)]
-  * [Marketing Services]
-    * [Inbound]
-      * [Content Marketing]
-        * [Blog Writing]
-        * [Social Media]
-      * [SEO]
-      * [ASO]
-    * [Outbound]
-      * [PPC Campaigns]
-        * [Google Adwords]
-        * [Google Remarketing]
-        * [YouTube TrueView]
-        * [Facebook Ads]
-  * [Business Development]
+* [Marketing] (Marketing)
+  * [Objective] (Objective)
+  * [Product Marketing] (Product Marketing)
+    * [Data-driven Design] (Data-driven Design)
+      * [Analytics] (Analytics)
+      * [User Stories] (User Stories)
+        * [Personas] (Personas)
+    * [Pirate Metrics (AARRR)] (Pirate Metrics (AARRR))
+  * [Marketing Services] (Marketing Services)
+    * [Inbound] (Inbound)
+      * [Content Marketing] (Content Marketing)
+        * [Blog Writing] (Blog Writing)
+        * [Social Media Management] (Social Media Management)
+      * [SEO] (SEO)
+      * [ASO] (ASO)
+    * [Outbound] (Outbound)
+      * [PPC Campaigns] (PPC Campaigns)
+        * [Google Adwords] (Google Adwords)
+        * [Google Remarketing] (Google Remarketing)
+        * [YouTube TrueView] (YouTube TrueView)
+        * [Facebook Ads] (Facebook Ads)
+  * [Business Development] (Business Development)
