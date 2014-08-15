@@ -6,11 +6,11 @@ It's definition is to communicate the value of a product or service to customers
 
 In the words of [Noah Kagan](http://okdork.com/), marketing is a formula. He calls it the WoW formula:
 
-What’s the problem you are solving?
+**W**hat’s the problem you are solving?
 
-whO’s the person that really has that problem? 
+**w**hO’s the person that really has that problem? 
 
-Where are those people?
+**W**here are those people?
 
 
 Sounds like something a marketer would make up.
