@@ -14,6 +14,6 @@ Sounds like something a marketer would make up.
 
 And now, when people hear the word, they think about clueless millennials posting on social media. Or gushing, insincere salesmen. Or analysts who make overly-complicated spreadsheets.
 
-So when Poetic started a marketing department, we took a page from Donald Draper's playbook.
+So when Poetic started a marketing department, we took advice from Donald Draper.
 
 > "If you don't like what's being said, change the conversation."
