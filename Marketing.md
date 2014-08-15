@@ -4,14 +4,11 @@ It's too big to understand.
 
 It's definition is to communicate the value of a product or service to customers for the purpose of generating value off that product or service. Sounds complicated and vague.
 
-In the words of [Noah Kagan](http://okdork.com/), marketing is a formula. He calls it the WoW formula:
+In the words of [Noah Kagan](http://okdork.com/), marketing is a formula. He calls it the **WoW formula**:
 
-**W**hat’s the problem you are solving?
-
-**w**hO’s the person that really has that problem? 
-
-**W**here are those people?
-
+1. What’s the problem you are solving?
+2. Who’s the person that really has that problem? 
+3. Where are those people?
 
 Sounds like something a marketer would make up.
 
