@@ -7,6 +7,7 @@
     * [Command line](Command line)
     * [Git](Git)
   * [Websites](Websites)
+    * [Design](Design)
     * [Drupal](Drupal)
     * [QA](Website_QA)
   * [Apps](Apps)
