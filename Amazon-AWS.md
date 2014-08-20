@@ -10,18 +10,9 @@
   "Version": "2012-10-17",
   "Statement": [
     {
-      "Sid": "Stmt1408558294000",
       "Effect": "Allow",
-      "Action": [
-        "s3:DeleteObject",
-        "s3:GetObject",
-        "s3:PutObject"
-      ],
-      "Resource": [
-        "arn:aws:s3:::app-development",
-        "arn:aws:s3:::app-staging",
-        "arn:aws:s3:::app-production"
-      ]
+      "Action": ["s3:*"],
+      "Resource": ["arn:aws:s3:::app-v2*"]
     }
   ]
 }
