@@ -12,6 +12,8 @@ In the words of [Noah Kagan](http://okdork.com/), marketing is a formula. He cal
 
 Sounds like something a marketer would make up.
 
-Now when people hear the word, they think about clueless millennials posting on social media. Or gushing, insincere salesmen. Or analysts who make overly-complicated spreadsheets. When Matt and I talked about starting Poetic's marketing department, I thought the whole industry was crazy voodoo magic that people with the gift of gab could sell to businesses looking for a lifesaver. I had three months to prove myself wrong. I knew I wanted marketing to actually mean something. So I took the advice of Donald Draper.
+Now when people hear the word, they think about clueless millennials posting on social media. Or gushing, insincere salesmen. Or analysts who make overly-complicated spreadsheets. When Matt and I first talked about a marketing department, I thought the whole industry was crazy voodoo magic that people with the gift of gab could sell to businesses looking for a lifesaver.
+
+I had three months to prove myself wrong. I knew marketing could mean something. So I took the advice of Donald Draper.
 
 > "If you don't like what's being said, change the conversation."
