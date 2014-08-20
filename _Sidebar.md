@@ -18,7 +18,7 @@
       * [Databases](Databases-for-Rails)
     * [iOS](iOS)
     * [Android](Android)
-    * [QA](App_QA)
+    * [QA](App-QA)
     * [AWS](Amazon-AWS)
 * [Marketing] (Marketing)
   * [Objective] (Objective)
