@@ -1,8 +1,8 @@
 Marketing's scope is massive. It touches technology, product, process, design, people, business and every other freaking thing ever. But marketing has a problem.
 
-It's too big to understand.
+It's so big it's hard to define.
 
-It's definition is to communicate the value of a product or service to customers for the purpose of generating value off that product or service. Sounds complicated and vague.
+Marketing's definition is to communicate the value of a product or service to customers for the purpose of generating value from that product or service. Sounds complicated and vague.
 
 In the words of [Noah Kagan](http://okdork.com/), marketing is a formula. He calls it the **WoW formula**:
 
