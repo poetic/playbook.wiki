@@ -26,7 +26,7 @@
   * [Product Marketing] (Product Marketing)
     * [Data-driven Design] (Data-driven Design)
       * [Analytics] (Analytics)
-        * [Pirate Metrics (AARRR)] (Pirate Metrics (AARRR))
+        * [Pirate Metrics - AARRR] (Pirate Metrics AARRR)
       * [User Stories] (User Stories)
         * [Personas] (Personas)
   * [Marketing Services] (Marketing Services)
