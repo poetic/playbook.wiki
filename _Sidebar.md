@@ -1,4 +1,4 @@
-* [Introduction](Home)
+* [Introduction](wiki/Home)
 * [Time](Time)
 * [Agile Workflow](Agile Workflow)
 * [Development](Development)
