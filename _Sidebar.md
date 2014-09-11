@@ -1,5 +1,5 @@
 * [Introduction](wiki/Home)
-* [Time](wiki/Time)
+* [Time](Time)
 * [Agile Workflow](wiki/Agile Workflow)
 * [Development](wiki/Development)
   * [Environment](wiki/Environment)
