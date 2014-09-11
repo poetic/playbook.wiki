@@ -1,6 +1,6 @@
 * [Introduction](Home)
 * [Time](Time)
-  * Email
+  * [Email] (Email)
 * [Agile Workflow](Agile Workflow)
 * [Development](Development)
   * [Environment](Environment)
