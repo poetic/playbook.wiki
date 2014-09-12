@@ -1,12 +1,11 @@
-Mkae sure to run these tests before you make any changes
+Making a site go live involves modifying the DNS. There are a number of things to research and keep in mind before making any changes to ensure no shenanigans happen. We don't want shenanigans!
 
-leafdns.com
+Before going live go to leafdns.com and input the domain name.
 
-record the url (http://leafdns.com/index.cgi?testid=C34EE634) so you have access dlater
-
-Parent NS Tests represents the nameservers listed at the registrar ex name.com
-
-Local NS Tests should match the Parent (might be inverted)
+* Record the url (ex: http://leafdns.com/index.cgi?testid=C34EE634) so you have access to the information later. This is very important because if anything goes wrong you will need to have the old information.
+* Also save the html of the page into a folder with the name of the site so we have a long term archive of the data as the url above will be come inactive after a few days.
+* Parent NS Tests represents the nameservers listed at the registrar, an example registrar is namecheap.com. The registrar is just the company where the domain name is controlled from.
+* Local NS Tests should match the Parent.
 
 Next important thing is MX Tests, shows where the mail is pointed
 
