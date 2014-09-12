@@ -12,9 +12,13 @@ Before going live go to leafdns.com and input the domain name.
 ## Whois
 
 Make sure to whois for the registrar information. Here is an example of relevant information: 
+
 Name Server: NS77.DOMAINCONTROL.COM
+
 Name Server: NS78.DOMAINCONTROL.COM
+
 Registrar Registration Expiration Date: 2015-09-04 12:30:51
+
 Registrar: GoDaddy.com, LLC
 
 Whois the IP from leafdns on the WWW Tests to see the orgname. Record this and any other data in a txt file in a folder with the name of the site for later reference.
