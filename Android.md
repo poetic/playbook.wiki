@@ -57,20 +57,18 @@ Remembering those commands is hard. I have a script you can add to apps that you
 http://developer.android.com/tools/publishing/app-signing.html
 http://stackoverflow.com/a/3804645/1720355
 
-## App icon and splash screens
+## App Icon
 
 The path to the final file is within the android folder of the cordova project. In our ember-cli apps, this will be `cordova/android/`
 
-**Icon sizing**
-
-The designer should name the files icon-32x32.png. The developer will rename each to icon.png when put in the correct folder.
+The designer should name the files icon-32x32.png. The developer will rename each to icon.png when put in the correct folder. Alpha allowed.
 
 + 36x36 - found in `res/drawable-ldpi`
 + 48x48 - found in `res/drawable-mdpi`
 + 72x72 - found in `res/drawable-hdpi`
 + 96x96 - found in `res/drawable-xhdpi`
 
-**Splashscreen sizing**
+## Splashscreen
 
 The files should be named screen-32x32.png. The developer will rename each to screen.png when put in the correct folder.
 
@@ -87,6 +85,15 @@ Landscape
 + 480x320 - found in `res/drawable-land-mdpi`
 + 800x480 - found in `res/drawable-land-hdpi`
 + 1280x720 - found in `res/drawable-land-xhdpi`
+
+## Play Store
+
+JPEG or 24-bit PNG (no alpha). Min length for any side: 320px. Max length for any side: 3840px.
+At least 2 screenshots are required overall. Max 8 screenshots per type. Types are phone, 7in tablet and 10in tablet.
+
++ 512x512 High res icon (alpha allowed)
++ 1024x500 Feature graphic (no alpha)
++ 180x120 Promo graphic (no alpha)
 
 **References**
 http://cordova.apache.org/docs/en/3.5.0/config_ref_images.md.html#Icons%20and%20Splash%20Screens
