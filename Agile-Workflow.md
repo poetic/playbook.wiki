@@ -12,7 +12,7 @@ At the conclusion of these meetings, each developer should have around 40 hours 
 
 ### Tuesday - Push Day
 
-Code will me merged from development into the master branch and pushed to production. Critical bugs will be the exception that we need to push before then.
+Code will be merged from development into the master branch and pushed to production. Critical bugs will be the exception that we need to push before then.
 
 ### Tuesday through Thursday - Midweek grinding
 
