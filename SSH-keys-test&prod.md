@@ -22,4 +22,14 @@ In nodes.pp add the variable and key, and a user in both the top and bottom sect
 
 Run aegirvps_update from the command line. Wait for processes to finish.
 
+Paste the pubkey into /var/aegir/.ssh/authorized_keys.
 
+Back to team members comp
+-------------------------
+Help team member setup an alias to ssh into test.
+
+Example: ssh -i ~/.ssh/aegir aegir@54.208.9.70
+
+Run source .bash_profile (or whatever file is used for aliases) to read the new aliases.
+
+Run the alias from the command line, choose yes if it asks about authorized keys, you should be logged in. If it asks for a password hit ctrl + c and do not try again, go get a more senior team lead.
