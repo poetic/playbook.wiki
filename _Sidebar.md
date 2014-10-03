@@ -14,7 +14,7 @@
     * [DNS] (DNS)
     * [TamAuth ISAM](TamAuth ISAM) 
     * [SSH keys test&prod](SSH keys test&prod)
-    * [mailchimp](mailchimp)
+    * [Mailchimp](Mailchimp)
   * [Apps](Apps)
     * [Rails](Rails)
       * [Guard](Guard)
