@@ -1,5 +1,3 @@
-# Git and Gitlab instructions
-
 Git and Gitlab are tools we use to collaborate on projects, and keep track of changes to our code.
 
 ### TL;DR
