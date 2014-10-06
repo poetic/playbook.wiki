@@ -6,7 +6,7 @@
   * [Environment](Environment)
     * [Boxen](Boxen)
     * [Command line](Command line)
-    * [Git](Git)
+    * [Git & Gitlab](Git-and-Gitlab)
   * [Websites](Websites)
     * [Design](Design)
     * [Drupal](Drupal)
