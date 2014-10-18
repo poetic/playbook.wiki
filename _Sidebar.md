@@ -15,6 +15,7 @@
     * [TamAuth ISAM](TamAuth ISAM) 
     * [SSH keys test&prod](SSH keys test&prod)
     * [Mailchimp](Mailchimp)
+    * [chmod](chmod)
   * [Apps](Apps)
     * [Rails](Rails)
       * [Guard](Guard)
