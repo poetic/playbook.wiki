@@ -34,3 +34,5 @@ The above chmod command would output this if we checked it in terminal:
 
 We can tell that this is a file and not a directory because the first column is a dash (-). The first 'rwx' is the User and is a 7, the second 'rwx' is the Group and is a 7, the last 'r-x' is the World and is the 5.
 
+Real world case: Sometimes when you run an operation on images or drag n drop them to a server using Transmit they might have the permissions changed. On the site the images will appear broken and the server will throw a 500 error if you go to the actual image. This is likely because the permission on them was set to 600. Remembering what we learned above we would see that the zeroes mean we cannot Read, Write or Execute from a World level (regular web user) thus when we go to them on the site it 500 errors because we do not have permission to view them.
+
