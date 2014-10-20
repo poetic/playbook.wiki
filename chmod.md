@@ -39,7 +39,10 @@ Examples
 chmod 600 file – owner can read and write
 chmod 700 file – owner can read, write and execute
 chmod 666 file – all can read and write
+chmod 775 file - owner can read, write and execute; all can read and execute
 chmod 777 file – all can read, write and execute
 
-Real world case: Sometimes when you run an operation on images or drag n drop them to a server using Transmit they might have the permissions changed. On the site the images will appear broken and the server will throw a 500 error if you go to the actual image. This is likely because the permission on them was set to 600. Remembering what we learned above we would see that the zeroes mean we cannot Read, Write or Execute from a World level (regular web user) thus when we go to them on the site it 500 errors because we do not have permission to view them.
+Real world case
+--------------- 
+Sometimes when you run an operation on images or drag n drop them to a server using Transmit they might have the permissions changed. On the site the images will appear broken and the server will throw a 500 error if you go to the actual image. This is likely because the permission on them was set to 600. Remembering what we learned above we would see that the zeroes mean we cannot Read, Write or Execute from a World level (regular web user) thus when we go to them on the site it 500 errors because we do not have permission to view them.
 
