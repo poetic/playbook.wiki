@@ -16,3 +16,8 @@ run vagrant up
 if errors fix them, ex: vagrant plugin install vagrant-triggers
 run vagrant up
 run vagrant sshfs
+
+there will be some red text about keys and a link to open up the site, copy them for later
+run vagrant sshfs
+note: answer with 'y' when prompted for platform directory creation
+go to browser and paste the link from the red text
