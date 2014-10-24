@@ -12,4 +12,7 @@ if errors run: git checkout sshfs
 if errors run: vagrant plugin install vagrant-sshfs
 if missing gem errors install those, ex: gem install json -v '1.8.1'
 note: read all errors and update system to eliminate them all
+run vagrant up
 if errors fix them, ex: vagrant plugin install vagrant-triggers
+run vagrant up
+run vagrant sshfs
