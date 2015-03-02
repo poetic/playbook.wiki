@@ -1,4 +1,6 @@
-Poetic Mini Hackathon is when we meet as a team after work to work and solve specific problems. The topics for this week are:
+Poetic Mini Hackathon is when we meet as a team after work to work and solve specific problems. Snacks and beer will be provided. The hackathon will start after work and go until people are ready to leave.
+
+The topics for this week are:
 
 ## Design
 
