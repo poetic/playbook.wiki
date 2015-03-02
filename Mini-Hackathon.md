@@ -11,7 +11,10 @@ Poetic Mini Hackathon is when we meet as a team after work to work and solve spe
 
 **Objective**: Work on mobile transition library
 
-**Goal**: 
+**Goal**: Understand how transitions work with liquid fire so we can build our own custom transition css library. 
+
+1. Make transition similar to UINav from iOS
+2. Make transition for modal 
 
 ## Back End
 
