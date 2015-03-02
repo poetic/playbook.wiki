@@ -17,4 +17,10 @@ Poetic Mini Hackathon is when we meet as a team after work to work and solve spe
 
 **Objective**: Help build an ember adaptor that handles offline first and syncing when the device has connection.
 
-**Goal**: 
+**Goal**: Let's implement the ```findQuery``` method in the ember-cli-sync-adapter!
+1. Make it work online.
+2. Make it work offline when connection is bad.
+3. Make sure when we have new data in online mode, the data in local database(for now we use localforage) will be updated.
+
+**Resources**:
+1. [ember-cli-sync-adapter] (https://github.com/poetic/ember-cli-sync-adapter#resources)
