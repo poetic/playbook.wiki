@@ -18,6 +18,7 @@ Poetic Mini Hackathon is when we meet as a team after work to work and solve spe
 3. Any other transition that we could use
 
 **Resources**:
+
 1. [liquid-fire] (https://github.com/ef4/liquid-fire)
 2. [Animate lib] (http://daneden.github.io/animate.css/)
 
