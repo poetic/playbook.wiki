@@ -13,9 +13,10 @@ Poetic Mini Hackathon is when we meet as a team after work to work and solve spe
 
 **Goal**: Understand how transitions work with liquid fire so we can leverage it to make our own custom transitions lib. 
 
-1. Make transition similar to UINav from iOS
-2. Make transition for modal
-3. Any other transition that we could use
+1. Understand how Ember Addons work
+2. Make transition similar to UINav from iOS
+3. Make transition for modal
+4. Any other transition that we could use
 
 **Resources**:
 
