@@ -44,7 +44,10 @@ We decided to drop this project and start a new one, since we think extending em
 
 ### 2013 March 10
 
+**Objective**: Help build an ember store that handles offline first and syncing when the device has connection.
+
 **Goal**: 
+
 1. Make findById work offline. 
 2. Discuss how do we do the syncing, how to manage the queue of jobs.
 
