@@ -44,7 +44,7 @@ We decided to drop this project and start a new one, since we think extending em
 
 ### 2013 March 10
 
-**Objective**: Help build an ember store that handles offline first and syncing when the device has connection.
+**Objective**: Build an ember store that handles offline first and syncing when the device has connection.
 
 **Goal**: 
 
