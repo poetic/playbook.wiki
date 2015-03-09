@@ -27,6 +27,7 @@ The topics for this week are:
 
 ## Back End
 
+### 2013 March 3
 **Objective**: Help build an ember adaptor that handles offline first and syncing when the device has connection.
 
 **Goal**: Let's implement the ```findQuery``` method in the ember-cli-sync-adapter!
@@ -37,3 +38,15 @@ The topics for this week are:
 
 **Resources**:
 1. [ember-cli-sync-adapter] (https://github.com/poetic/ember-cli-sync-adapter#resources)
+
+**Result**:
+We decided to drop this project and start a new one, since we think extending ember data store is a better idea to do the syncing.
+
+### 2013 March 10
+
+**Goal**: 
+1. Make findById work offline. 
+2. Discuss how do we do the syncing, how to manage the queue of jobs.
+
+**Resources**
+1. [ember-ice-sync](https://github.com/Chun-Yang/ember-ice-sync)
