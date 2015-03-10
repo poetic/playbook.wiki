@@ -56,3 +56,7 @@ We decided to drop this project and start a new one, since we think extending em
 
 **Resources**
 1. [ember-ice-sync](https://github.com/Chun-Yang/ember-ice-sync)
+
+**Second Objective**: 
+
+TBA
