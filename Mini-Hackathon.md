@@ -25,6 +25,9 @@ The topics for this week are:
 1. [liquid-fire] (https://github.com/ef4/liquid-fire)
 2. [Animate lib] (http://daneden.github.io/animate.css/)
 
+**Result**:
+We successfully created a custom animation using liquid-fire's custom animations api to simulate iOS's UINav transitions. Success!
+
 ## Back End
 
 ### 2013 March 3
