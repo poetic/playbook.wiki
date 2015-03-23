@@ -17,10 +17,6 @@ user on this server.
 
     # addgroup sftponly
 
-**2.** Add 'aegir' user to the 'sftponly' group:
-
-    # adduser aegir sftponly
-
 
 User setup
 ----------
