@@ -17,6 +17,7 @@
     * [Mailchimp](Mailchimp)
     * [chmod](chmod)
     * [Local Dev](Local Dev)
+    * [SFTP Access](Granting-SFTP-access-to-an-Aegir-hosted-site)
   * [Apps](Apps)
     * [Rails](Rails)
       * [Guard](Guard)
