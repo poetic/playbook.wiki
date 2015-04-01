@@ -18,6 +18,7 @@
     * [chmod](chmod)
     * [Local Dev](Local Dev)
     * [SFTP Access](Granting-SFTP-access-to-an-Aegir-hosted-site)
+    * [Varnish](Varnish)
   * [Apps](Apps)
     * [Rails](Rails)
       * [Guard](Guard)
