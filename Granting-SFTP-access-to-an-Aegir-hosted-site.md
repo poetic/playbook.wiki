@@ -31,12 +31,16 @@ These steps are only required once per user.
 
     # adduser $SFTP_USER
 
-**2.** Secure the user's home:
+**2.** Add the user to the 'sftponly' group
+
+    # usermod -a -G sftponly $SFTP_USER
+
+**3.** Secure the user's home:
 
     # chown root:root /home/$SFTP_USER
     # chmod go-w /home/$SFTP_USER
 
-**3.** (Optional) Block SSH access for the user:
+**4.** (Optional) Block SSH access for the user:
 
     # chsh $SFTP_USER -s /bin/false
 
