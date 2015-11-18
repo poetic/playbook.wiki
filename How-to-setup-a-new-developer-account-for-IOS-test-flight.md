@@ -18,9 +18,9 @@
   - click + on https://itunesconnect.apple.com/WebObjects/iTunesConnect.woa/ra/ng/app
   - create a new bundle ID 
 
-- (We have a XC:* wild card provisioning profile we do not need to create a new one) Create a Provisioning Profiles *Member Center*  
+- Create a Provisioning Profiles *Member Center*  
   https://developer.apple.com/account/ios/profile/profileList.action
-  NOTE: You need to select the right certificate.
+  NOTE: You need to select the right certificate. If you do not know which one to choose, create multiple (3) of them with different provisioning profiles. Any try one by one in the Build Settings -> Code Signing -> Provisioning Profile.
 
 - Remove previous Provisioning Profile on the machine that relate to the app to avoid potential conflict and drama 
 
